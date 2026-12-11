@@ -10,14 +10,9 @@
     />
     <meta name="theme-color" content="#844442" />
     <link rel="icon" href="images/menzu.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Palanquin+Dark:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css?v=202610021229" />
-    <script src="js/main.js?v=202610021229" defer></script>
+    <link rel="stylesheet" href="css/fonts.css?v=202612111300" />
+    <link rel="stylesheet" href="css/style.css?v=202612111300" />
+    <script src="js/main.js?v=202612111300" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -510,13 +505,11 @@
             </div>
           </div>
           <div class="map">
-            <iframe
-              title="Karte: Pizzahüsli Menzu"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1352.680758146068!2d8.083215971237557!3d47.307275597451216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47902331dac2e7d5%3A0xd46e9994754d2e1d!2sPizzah%C3%BCsli%20Menzu!5e0!3m2!1sde!2sch!4v1717077770744!5m2!1sde!2sch"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
+            <div class="map-consent">
+              <p>Die Karte wird von Google Maps geladen. Dabei erhält Google Ihre IP-Adresse. <a href="datenschutz.html#karte">Mehr dazu</a></p>
+              <button type="button" class="btn" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1352.680758146068!2d8.083215971237557!3d47.307275597451216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47902331dac2e7d5%3A0xd46e9994754d2e1d!2sPizzah%C3%BCsli%20Menzu!5e0!3m2!1sde!2sch!4v1717077770744!5m2!1sde!2sch">Karte anzeigen</button>
+              <a href="https://maps.google.com/?q=Pizzah%C3%BCsli%20Menzu%2C%205040%20Sch%C3%B6ftland" target="_blank" rel="noopener">In Google Maps öffnen</a>
+            </div>
           </div>
         </div>
       </section>
@@ -534,6 +527,7 @@
           </a>
         </div>
         <p class="copyright">© <span data-year>2025</span> Pizzahüsli Menzu · Website von <a href="https://matteojakob.ch" target="_blank" rel="noopener">Matteo Jakob</a></p>
+        <p class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
       </div>
     </footer>
   </body>

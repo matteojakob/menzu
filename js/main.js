@@ -51,3 +51,17 @@ if (tabs.length) {
 document.querySelectorAll("[data-year]").forEach((el) => {
   el.textContent = new Date().getFullYear();
 });
+
+// Google Maps erst nach Klick laden, damit ohne Zustimmung keine Daten an Google gehen
+const mapButton = document.querySelector("[data-map-src]");
+if (mapButton) {
+  mapButton.addEventListener("click", () => {
+    const frame = document.createElement("iframe");
+    frame.title = "Karte: Pizzahüsli Menzu";
+    frame.src = mapButton.dataset.mapSrc;
+    frame.loading = "lazy";
+    frame.referrerPolicy = "no-referrer-when-downgrade";
+    frame.allowFullscreen = true;
+    mapButton.closest(".map").replaceChildren(frame);
+  });
+}
